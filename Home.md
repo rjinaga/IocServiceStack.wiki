@@ -9,4 +9,3 @@
 - Multi level dependencies
 - Replace or Add dependencies
 - Highly extensible
-- Strict mode features enables ServiceAttribute attribute cannot be set more than one implemention of same interface while -automap the services.

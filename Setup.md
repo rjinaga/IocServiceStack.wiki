@@ -44,7 +44,9 @@ var configRef = IocServiceProvider.Configure(config =>
 {
     config.Services((service) =>
     {
-       service.AddDependencies((dopt) => { dopt.Name = "DataContext"; /*Dependency factory name */ });
+       service.AddDependencies((dopt) => {
+            dopt.Name = "DataContext"; /*Dependency factory name */ 
+       });
     });
 });
 ```

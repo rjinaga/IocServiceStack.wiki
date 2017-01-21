@@ -1,3 +1,3 @@
-[Home](Home)
-[Setup](Setup)
-turns IocServiceStack services into WebApi
+* [Home](Home)
+* [Setup](Setup)
+* _Turns IocServiceStack services into WebApi_

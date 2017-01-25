@@ -9,6 +9,6 @@
 - Multi level dependencies
 - Add or Replace dependencies
 - Multiple services support; 
-  *services can be accessed by service name of the same contract*
+  *services of a contract can be accessed by service name*
 - Highly extensible
 

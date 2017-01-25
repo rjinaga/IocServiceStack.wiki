@@ -2,6 +2,6 @@
 * IocServiceStack
  * **[Home](Home)**
  * **[Setup](Setup)**
- * **Access service**
- * **Access service by name**
+ * **[Accessing Service](Accessing Service)**
+ * **[Accessing service by Name](Accessing service by Name)**
  * **_Turns IocServiceStack services into WebApi_**

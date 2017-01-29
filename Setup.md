@@ -42,7 +42,7 @@ var configRef = IocServicelet.Configure(config =>
 ```c#
 var configRef = IocServicelet.Configure(config =>
 {
-    config.Services((service) =>
+    config.AddServices((service) =>
     {
        service.AddDependencies((dopt) => {
             dopt.Name = "DataContext"; /*Dependency factory name */ 

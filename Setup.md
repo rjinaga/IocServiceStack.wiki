@@ -5,7 +5,7 @@ You can configure dependencies in several ways, either automatically wire up the
 ##Automatically wires up the services with three level dependencies
 
 ```c#
-var configRef = IocServiceProvider.Configure(config =>
+var configRef = IocServicelet.Configure(config =>
 {
     config.AddServices((service) =>
     {
@@ -40,7 +40,7 @@ var configRef = IocServiceProvider.Configure(config =>
 ###Initialization
 
 ```c#
-var configRef = IocServiceProvider.Configure(config =>
+var configRef = IocServicelet.Configure(config =>
 {
     config.Services((service) =>
     {

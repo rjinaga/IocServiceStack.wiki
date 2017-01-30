@@ -1,5 +1,12 @@
 You can build and configure service decorators globally or contract level. Decorators of the interface will be executed when the instance is being created. It provides the flexibility of modifying the object or inject concrete objects at runtime.
 
+```c#
+/*use decorator*/
+namespace BusinessContractLibrary
+{
+    using IocServiceStack;
+    using Models;
+
     [Contract, CustomerDecorator]
     public interface ICustomer
     {
@@ -7,7 +14,8 @@ You can build and configure service decorators globally or contract level. Decor
         void AddCustomer(Customer customer);
     }
 }
-
+```
+```c#
 /*Implement decorator*/
 namespace BusinessContractLibrary
 {

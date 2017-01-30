@@ -13,21 +13,14 @@ var configRef = IocServicelet.Configure(config =>
         service.Namespaces = new[] { "BusinessService" };
         service.Assemblies = new[] { "BusinessServiceLibrary" };
 
-        service.AddDependencies((repository) =>
+        service.AddDependencies((data) =>
         {
-            repository.Name = "Repository";
-            repository.Namespaces = new[] { "RepositoryService" }; ;
-            repository.Assemblies = new[] { "RepositoryServiceLibrary" };
-
-            repository.AddDependencies((data) =>
-            {
-                data.Name = "Data";
-                data.Namespaces = new[] { "DataService" };
-                data.Assemblies = new[] { "DataServiceLibrary" };
-            });
+             data.Name = "Data";
+             data.Namespaces = new[] { "DataService" };
+             data.Assemblies = new[] { "DataServiceLibrary" };
         });
 
-        opt.StrictMode = true;
+        service.StrictMode = true;
     });
   //.RegisterServiceProvider(new ProxyServiceProvider());
 });

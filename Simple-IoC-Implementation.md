@@ -1,10 +1,10 @@
 ### Simple IoC Implementation  Example
 
 ```c#
-   var simpleContainer = IocServicelet.CreateIocContainer();
+   var configRef = IocServicelet.Configure();
    
    //different overloads of add method 
-   simpleContainer.GetServiceFactory().Add<IEmployee, Employee>()
+   configRef.GetServiceFactory().Add<IEmployee, Employee>()
                                 .Add<IEmployee>(() => new Employee1(), "Employee1") 
                                 .Add<IEmployee>(() => new Employee2(), "Employee2")
                                 .Add<IEmployee>(typeof(Employee3), "Employee3")

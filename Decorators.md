@@ -1,5 +1,17 @@
 You can build and configure service decorators globally or contract level. Decorators of the interface will be executed when the instance is being created. It provides the flexibility of modifying the object or inject concrete objects at runtime.
 
+### Register decorators with the global IoC container - Example
+> You can also register decorators with the isolated containers.
+
+```c#
+var configRef = IocServicelet.Configure(config =>
+{
+  /* ..... */
+  config.Decorators.Add(new CustomInjectorDecorator());
+}
+
+```
+
 ```c#
 /*use decorator*/
 namespace BusinessContractLibrary

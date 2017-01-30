@@ -5,3 +5,4 @@
  * **[Configuration](Setup)**
  * **[Accessing Service](Accessing Service)**
  * **[Accessing service by Name](Accessing service by Name)**
+ * **[Decorators](Decorators)**

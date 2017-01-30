@@ -2,7 +2,7 @@
 
 You can configure dependencies in several ways, either automatically wire up the services with their contracts or map the services with their contracts manually. You can also wire up the services together.
 
-##Automatically wires up the services with three level dependencies
+##Automatically wires up the services with two level dependencies
 
 ```c#
 var configRef = IocServicelet.Configure(config =>

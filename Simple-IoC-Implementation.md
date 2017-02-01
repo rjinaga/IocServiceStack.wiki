@@ -1,7 +1,7 @@
 ### Simple IoC Implementation  Example
 
 ```c#
-   var configRef = IocServicelet.Configure();
+   var configRef = IocServicelet.Configure(config => { });
    
    //different overloads of add method 
    configRef.GetServiceFactory().Add<IEmployee, Employee>()

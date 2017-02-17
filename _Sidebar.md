@@ -9,3 +9,5 @@
  * **[Shared Dependencies](Shared Dependencies)**
  * **[Reuse Dependencies](Reuse Dependencies)**
  * **[Singleton Services](Singleton Services)**
+ * **[Ignore Dependencies](Ignore Dependencies)**
+

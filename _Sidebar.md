@@ -10,4 +10,6 @@
  * **[Reuse Dependencies](Reuse Dependencies)**
  * **[Singleton Services](Singleton Services)**
  * **[Ignore Dependencies](Ignore Dependencies)**
+ * **[ServiceInit Attribute](ServiceInit Attribute)**
+
 

@@ -7,3 +7,5 @@
  * **[Accessing service by Name](Accessing service by Name)**
  * **[Decorators](Decorators)**
  * **[Shared Dependencies](Shared Dependencies)**
+ * **[Reuse Dependencies](Reuse Dependencies)**
+ * **[Singleton Services](Singleton Services)**

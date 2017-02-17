@@ -11,5 +11,7 @@
  * **[Singleton Services](Singleton Services)**
  * **[Ignore Dependencies](Ignore Dependencies)**
  * **[ServiceInit Attribute](ServiceInit Attribute)**
+ * **[Internal and External Attributes](Internal and External Attributes)**
+
 
 

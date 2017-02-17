@@ -4,7 +4,7 @@
    var configRef = IocServicelet.Configure(config => { });
    
    //different overloads of add method 
-   configRef.GetServiceFactory().Add<IEmployee, Employee>()
+    configRef.GetRootContainer().Add<IEmployee, Employee>()
                                 .Add<IEmployee>(() => new Employee1(), "Employee1") 
                                 .Add<IEmployee>(() => new Employee2(), "Employee2")
                                 .Add<IEmployee>(typeof(Employee3), "Employee3")

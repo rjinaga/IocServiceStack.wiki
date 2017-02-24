@@ -5,8 +5,7 @@ This framework supports multiple services. so if there are more services for the
 var container = IocServicelet.CreateContainer(config=> { 
 config.AddServices(s => s.AddDependencies(opt => { opt.Name = "Data"; })); });
 
-//Add services to the root container and dependency container
-
+//Add services to the root and dependency container
 container.GetRootContainer().Add<IEmployee, Employee>();
 
 container.GetDependencyContainer("Data").Add<IExecutive, CEO>("CEO")

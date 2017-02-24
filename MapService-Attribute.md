@@ -6,7 +6,7 @@ var container = IocServicelet.CreateContainer(config=> {
 config.AddServices(s => s.AddDependencies(opt => { opt.Name = "Data"; })); });
 
 //Add services to the root and dependency container
-container.GetRootContainer().Add<IEmployee, Employee>();
+container.GetRootContainer().Add<IOrg, Organization>();
 
 container.GetDependencyContainer("Data").Add<IExecutive, CEO>("CEO")
                                         .Add<IExecutive, CTO>("CTO");
@@ -14,7 +14,7 @@ container.GetDependencyContainer("Data").Add<IExecutive, CEO>("CEO")
 
 ```c#
 
-interface IEmployee
+interface IOrg
 {
     IExecutive CEO { get; }
     IExecutive CTO { get; }
@@ -23,9 +23,9 @@ interface IExecutive
 {
 }
 
-class Employee : IEmployee
+class Organization : IOrg
 {
-    public Employee([MapService("CEO")] IExecutive executive1, 
+    public Organization([MapService("CEO")] IExecutive executive1, 
                     [MapService("CTO")] IExecutive executive2 )
     {
         CEO = executive1;

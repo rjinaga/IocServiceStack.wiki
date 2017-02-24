@@ -7,9 +7,9 @@
  * **[Accessing service by Name](Accessing service by Name)**
  * **[Decorators](Decorators)**
  * **[Shared Dependencies](Shared Dependencies)**
- * **[Reuse Dependencies](Reuse Dependencies)**
  * **[Singleton Services](Singleton Services)**
- * **[Ignore Dependencies](Ignore Dependencies)**
+ * **[Ignore Attribute](Ignore Attribute)**
+ * **[ReuseDependency Attribute](ReuseDependency Attribute)**
  * **[ServiceInit Attribute](ServiceInit Attribute)**
  * **[MapService Attribute](MapService Attribute)**
  * **[Internal and External Attributes](Internal and External Attributes)**

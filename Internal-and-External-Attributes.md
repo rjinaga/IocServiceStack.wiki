@@ -30,10 +30,7 @@ class Level0 : ILevel0
     public Level0(ILevel1 level1, [Internal]ILevel2 level2, 
                   [External("C2")]ILevel3 levl3)
     {
-        if (level1 == null || level2 == null || levl3 == null)
-        {
-            throw new Exception("Internal/External is failed.");
-        }
+      
     }
 }
 ```

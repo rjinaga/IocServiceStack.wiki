@@ -1,4 +1,4 @@
-If a requested service is added within the same container, then framework will not inject the dependency in order to work you must set Internal attribute. By using External attribute, you can specify the dependency container name where dependency service must be retrieved and External attribute works towards their dependencies because internal data structure of containers follows the singly linked data structure.
+If dependency service is exist within the same container, then framework will not inject the dependency. In order to work you must set the Internal attribute to that specific parameter. By using External attribute, you can specify the dependency container name where dependency service must be retrieved. External attribute works towards their dependencies because internal data structure of containers follows the singly linked data structure, it does not look upward.
 
 ```c#
 var container = IocServicelet.CreateContainer(config =>

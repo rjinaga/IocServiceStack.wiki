@@ -7,11 +7,12 @@
  * **[Accessing service by Name](Accessing service by Name)**
  * **[Decorators](Decorators)**
  * **[Shared Dependencies](Shared Dependencies)**
- * **[Ignore Attribute](Ignore Attribute)**
- * **[ReuseDependency Attribute](ReuseDependency Attribute)**
- * **[ServiceInit Attribute](ServiceInit Attribute)**
- * **[MapService Attribute](MapService Attribute)**
- * **[Internal and External Attributes](Internal and External Attributes)**
+ * **Attributes**
+    * **[Ignore Attribute](Ignore Attribute)**
+    * **[ReuseDependency Attribute](ReuseDependency Attribute)**
+    * **[ServiceInit Attribute](ServiceInit Attribute)**
+    * **[MapService Attribute](MapService Attribute)**
+    * **[Internal and External Attributes](Internal and External Attributes)**
 
 
 

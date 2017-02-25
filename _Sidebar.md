@@ -7,8 +7,8 @@
  * **[Accessing Service by Name](Accessing service by Name)**
  * **[Decorators](Decorators)**
  * **[Shared Dependencies](Shared Dependencies)**
- * **[Multi Service Dependency Injection](Multi Service Dependency Injection)**
- * **[Multi level Dependency Injection](Multi--level-dependency-injection)** 
+ * **[Multi-service Dependency Injection](Multi Service Dependency Injection)**
+ * **[Multi-level Dependency Injection](Multi--level-dependency-injection)** 
  * **Attributes**
     * **[Ignore Attribute](Ignore Attribute)**
     * **[ReuseDependency Attribute](ReuseDependency Attribute)**

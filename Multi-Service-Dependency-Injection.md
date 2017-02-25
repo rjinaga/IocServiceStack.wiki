@@ -9,7 +9,7 @@ container.GetRootContainer().Add<ICustomerValidation, PlatinumCustomerValidation
 
 ```
 
-### Accessing service 
+#### Accessing service 
 ```c#
 ICustomerValidation validation = ServiceManager.GetService<ICustomerValidation>("name of your service"); //Platinum or Gold or Silver
 

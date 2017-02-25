@@ -1,12 +1,39 @@
-### Multi-level dependency injection using Root and Shared Containers.
-
+### Multi-level dependency injection using Root and Dependency Containers.
 #### Example
 ```c#
-var container = IocServicelet.CreateContainer();
-container.GetRootContainer().Add<ICustomer, CustomerService>(); /*this depends on the ICustomerRepository*/
+var container = IocServicelet.CreateContainer(config =>
+{
+    config.AddServices(service =>
+    {
+        service.AddDependencies(opt =>
+        {
+            opt.Name = "D1";
 
-container.GetSharedContainer().Add<ICustomerRepository, CustomerRepository>() /*this depends on the IDbContext*/
-                              .Add<IDbContext>(()=> new AdventureDbContext())
+            opt.AddDependencies(dopt =>
+            {
+                dopt.Name = "D2";
+            });
+        });
+    });
+});
+
+container.GetRootContainer().Add<ICustomer, CustomerService>(); 
+
+//Add dependency to D1
+container.GetDependencyContainer("D1").Add<ICustomerRepository, CustomerRepository>();
+
+//Add dependency to D2
+container.GetDependencyContainer("D2").Add<IDbContext, AdventureDbContext>();
+
+```
+### OR Multi-level dependency injection using Root and Shared Containers.
+#### Example
+```c#
+var container = IocServicelet.CreateContainer( );
+container.GetRootContainer().Add<ICustomer, CustomerService>();
+
+container.GetSharedContainer().Add<ICustomerRepository, CustomerRepository>() 
+                              .Add<IDbContext, AdventureDbContext>()
                               ;
 ```
 
